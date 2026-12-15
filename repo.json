@@ -1,0 +1,31 @@
+{
+  "pack": {
+    "id": "yurika.hoeruko.matic.custom",
+    "name": "Yurika",
+    "characters": [
+      "Yurika"
+    ],
+    "authors": [
+      "Hoeruko",
+      "Matic"
+    ],
+    "kind": [
+      "Characters"
+    ],
+    "source": "",
+    "dddg2Path": "https://imbluecarti1629.github.io/test/index.json",
+    "description": "Hoeruko — Sprite creator/design; Matic — Sprite set & casual. Converted for DDDG from the supplied Ren’Py sprite definitions.",
+    "preview": [
+      "https://imbluecarti1629.github.io/test/preview.png"
+    ],
+    "searchWords": [
+      "Yurika",
+      "uniform",
+      "casual"
+    ]
+  },
+  "authors": {
+    "Hoeruko": {},
+    "Matic": {}
+  }
+}

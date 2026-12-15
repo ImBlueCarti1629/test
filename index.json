@@ -1,0 +1,503 @@
+{
+  "$schema": "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v2/schema.json",
+  "version": "2.0",
+  "packId": "yurika.hoeruko.matic.custom",
+  "packName": "Yurika",
+  "authors": [
+    "Hoeruko",
+    "Matic"
+  ],
+  "packCredits": "Hoeruko — Sprite creator/design; Matic — Sprite set & casual. Converted for DDDG from the supplied Ren’Py sprite definitions.",
+  "folder": "./",
+  "characters": [
+    {
+      "id": "ddlc.fan.yurika.hoeruko.matic",
+      "label": "Yurika",
+      "chibi": "icon.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "standing": {
+          "variants": [
+            [
+              "sprites/Yuri/a.png"
+            ],
+            [
+              "sprites/Yuri/b.png"
+            ],
+            [
+              "sprites/Yuri/c.png"
+            ],
+            [
+              "sprites/Yuri/d.png"
+            ],
+            [
+              "sprites/Yuri/e.png"
+            ],
+            [
+              "sprites/Yuri/f.png"
+            ],
+            [
+              "sprites/Yuri/g.png"
+            ],
+            [
+              "sprites/Yuri/h.png"
+            ],
+            [
+              "sprites/Yuri/i.png"
+            ],
+            [
+              "sprites/Yuri/k.png"
+            ],
+            [
+              "sprites/Yuri/j.png"
+            ],
+            [
+              "sprites/Yuri/l.png"
+            ],
+            [
+              "sprites/Yuri/m.png"
+            ],
+            [
+              "sprites/Yuri/n.png"
+            ],
+            [
+              "sprites/Yuri/o.png"
+            ],
+            [
+              "sprites/Yuri/p.png"
+            ],
+            [
+              "sprites/Yuri/q.png"
+            ],
+            [
+              "sprites/Yuri/r.png"
+            ],
+            [
+              "sprites/Yuri/s.png"
+            ],
+            [
+              "sprites/Yuri/t.png"
+            ],
+            [
+              "sprites/Yuri/u.png"
+            ],
+            [
+              "sprites/Yuri/v.png"
+            ],
+            [
+              "sprites/Yuri/w.png"
+            ],
+            [
+              "sprites/Monika/a.png"
+            ],
+            [
+              "sprites/Monika/b.png"
+            ],
+            [
+              "sprites/Monika/c.png"
+            ],
+            [
+              "sprites/Monika/d.png"
+            ],
+            [
+              "sprites/Monika/e.png"
+            ],
+            [
+              "sprites/Monika/f.png"
+            ],
+            [
+              "sprites/Monika/g.png"
+            ],
+            [
+              "sprites/Monika/h.png"
+            ],
+            [
+              "sprites/Monika/i.png"
+            ],
+            [
+              "sprites/Monika/k.png"
+            ],
+            [
+              "sprites/Monika/j.png"
+            ],
+            [
+              "sprites/Monika/l.png"
+            ],
+            [
+              "sprites/Monika/m.png"
+            ],
+            [
+              "sprites/Monika/n.png"
+            ],
+            [
+              "sprites/Monika/o.png"
+            ],
+            [
+              "sprites/Monika/p.png"
+            ],
+            [
+              "sprites/Monika/q.png"
+            ],
+            [
+              "sprites/Monika/r.png"
+            ],
+            [
+              "sprites/Yuri/y1.png"
+            ],
+            [
+              "sprites/Yuri/y2.png"
+            ],
+            [
+              "sprites/Yuri/y3.png"
+            ],
+            [
+              "sprites/Yuri/y4.png"
+            ],
+            [
+              "sprites/Yuri/y5.png"
+            ],
+            [
+              "sprites/Yuri/y6.png"
+            ],
+            [
+              "sprites/Yuri/y7.png"
+            ]
+          ],
+          "previewSize": [
+            540,
+            350
+          ],
+          "previewOffset": [
+            248,
+            0
+          ]
+        },
+        "leaning": {
+          "variants": [
+            [
+              "sprites/Yuri/a2.png"
+            ],
+            [
+              "sprites/Yuri/b2.png"
+            ],
+            [
+              "sprites/Yuri/c2.png"
+            ],
+            [
+              "sprites/Yuri/d2.png"
+            ],
+            [
+              "sprites/Yuri/e2.png"
+            ],
+            [
+              "sprites/Monika/a2.png"
+            ],
+            [
+              "sprites/Monika/b2.png"
+            ]
+          ],
+          "previewSize": [
+            380,
+            350
+          ],
+          "previewOffset": [
+            185,
+            25
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "yurika-outfits",
+          "styleComponents": [
+            {
+              "id": "outfit",
+              "label": "Outfit",
+              "variants": {
+                "uniform": "School uniform",
+                "casual": "Casual"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "outfit": "uniform"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "standing"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/1l.png",
+                        "sprites/1r.png"
+                      ],
+                      [
+                        "sprites/1l.png",
+                        "sprites/2r.png"
+                      ],
+                      [
+                        "sprites/1l.png",
+                        "sprites/3r.png"
+                      ],
+                      [
+                        "sprites/1l.png",
+                        "sprites/4r.png"
+                      ],
+                      [
+                        "sprites/2l.png",
+                        "sprites/1r.png"
+                      ],
+                      [
+                        "sprites/2l.png",
+                        "sprites/2r.png"
+                      ],
+                      [
+                        "sprites/2l.png",
+                        "sprites/3r.png"
+                      ],
+                      [
+                        "sprites/2l.png",
+                        "sprites/4r.png"
+                      ],
+                      [
+                        "sprites/3l.png",
+                        "sprites/1r.png"
+                      ],
+                      [
+                        "sprites/3l.png",
+                        "sprites/2r.png"
+                      ],
+                      [
+                        "sprites/3l.png",
+                        "sprites/3r.png"
+                      ],
+                      [
+                        "sprites/3l.png",
+                        "sprites/4r.png"
+                      ],
+                      [
+                        "sprites/1r.png",
+                        "sprites/4l.png"
+                      ],
+                      [
+                        "sprites/2r.png",
+                        "sprites/4l.png"
+                      ],
+                      [
+                        "sprites/3r.png",
+                        "sprites/4l.png"
+                      ],
+                      [
+                        "sprites/4l.png",
+                        "sprites/4r.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    560,
+                    960
+                  ],
+                  "previewOffset": [
+                    228,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "leaning",
+                  "compatibleHeads": [
+                    "leaning"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/5.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    730,
+                    960
+                  ],
+                  "previewOffset": [
+                    161,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            },
+            {
+              "components": {
+                "outfit": "casual"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "standing"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/1bl.png",
+                        "sprites/1br.png"
+                      ],
+                      [
+                        "sprites/1bl.png",
+                        "sprites/2br.png"
+                      ],
+                      [
+                        "sprites/1bl.png",
+                        "sprites/3br.png"
+                      ],
+                      [
+                        "sprites/1bl.png",
+                        "sprites/4br.png"
+                      ],
+                      [
+                        "sprites/2bl.png",
+                        "sprites/1br.png"
+                      ],
+                      [
+                        "sprites/2bl.png",
+                        "sprites/2br.png"
+                      ],
+                      [
+                        "sprites/2bl.png",
+                        "sprites/3br.png"
+                      ],
+                      [
+                        "sprites/2bl.png",
+                        "sprites/4br.png"
+                      ],
+                      [
+                        "sprites/3bl.png",
+                        "sprites/1br.png"
+                      ],
+                      [
+                        "sprites/3bl.png",
+                        "sprites/2br.png"
+                      ],
+                      [
+                        "sprites/3bl.png",
+                        "sprites/3br.png"
+                      ],
+                      [
+                        "sprites/3bl.png",
+                        "sprites/4br.png"
+                      ],
+                      [
+                        "sprites/1br.png",
+                        "sprites/4bl.png"
+                      ],
+                      [
+                        "sprites/2br.png",
+                        "sprites/4bl.png"
+                      ],
+                      [
+                        "sprites/3br.png",
+                        "sprites/4bl.png"
+                      ],
+                      [
+                        "sprites/4bl.png",
+                        "sprites/4br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    560,
+                    960
+                  ],
+                  "previewOffset": [
+                    228,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "leaning",
+                  "compatibleHeads": [
+                    "leaning"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/5b.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    730,
+                    960
+                  ],
+                  "previewOffset": [
+                    161,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
